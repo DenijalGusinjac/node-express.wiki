@@ -15,8 +15,8 @@ Se nalaze u folderu db/migration, seeds se nalazi u folderu db/seeds ispred svak
 
 # Admin user
 Se kreira pomocu seeda, a njegovi login podatci su:
-username: admin@admin.com
-password: admin1234
+* username: admin@admin.com
+* password: admin1234
 
 # Nisam stigao uraditi
 * Validacije prilikom unosa istog emaila pri registraciji.
