@@ -24,6 +24,7 @@ password: admin1234
 * Validacije prilikom kreiranja upitnika, stranica, pitanja, odgovara.
 * Order pitanja i stranica.
 * Ispis pitanja po stranicama.
+* Edit Delete opcija radi samo prilikom editovanja questionnaire.
 
 
 
