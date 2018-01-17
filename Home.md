@@ -23,6 +23,10 @@ Se kreira pomocu seeda, a njegovi login podatci su:
 * Error poruke prilikom logina.
 * Ukoliko probate uzeti ispit sa userom a nema questiona stranica ce puci.
 
+# Poboljsanja
+* Baza bi se mogla i bolje postaviti tako da tabela pages bude many to many iz razloga da razliciti upitnici mogu imati isti set pitanja, isto tako i sa tabelom questions tako da bi razlicite stranice mogle birati ista pitanja.
+* Takoder ubacivanjem jednog od front-end frameworka i ajax pozive na validacije.
+
 
 
 
