@@ -21,10 +21,8 @@ Se kreira pomocu seeda, a njegovi login podatci su:
 # Nisam stigao uraditi
 * Validacije prilikom unosa istog emaila pri registraciji.
 * Error poruke prilikom logina.
-* Validacije prilikom kreiranja upitnika, stranica, pitanja, odgovara.
-* Order pitanja i stranica.
-* Ispis pitanja po stranicama.
-* Edit Delete opcija radi samo prilikom editovanja questionnaire.
+* Ukoliko probate uzeti ispit sa userom a nema questiona stranica ce puci.
+
 
 
 
